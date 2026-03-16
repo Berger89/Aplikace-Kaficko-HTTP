@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Evidence drinků</title>
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+    <div class="card">
+
+        <h1>☕ Evidence drinků</h1>
+
+        <form id="drinkForm">
+
+            <label>Uživatel</label>
+            <select id="userSelect" required></select>
+
+            <div class="drink-list">
+
+                <div class="drink">
+                    <label>Kafe</label>
+                    <input type="number" name="Coffe" min="0" value="0">
+                </div>
+
+                <div class="drink">
+                    <label>Espresso</label>
+                    <input type="number" name="Espresso" min="0" value="0">
+                </div>
+
+                <div class="drink">
+                    <label>Mléko</label>
+                    <input type="number" name="Mléko" min="0" value="0">
+                </div>
+
+                <div class="drink">
+                    <label>Long</label>
+                    <input type="number" name="Long" min="0" value="0">
+                </div>
+
+                <div class="drink">
+                    <label>Doppio+</label>
+                    <input type="number" name="Doppio+" min="0" value="0">
+                </div>
+
+            </div>
+
+            <button type="submit">Uložit záznam</button>
+
+        </form>
+
+        <div id="message"></div>
+
+    </div>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
